@@ -1,0 +1,10 @@
+Up w
+Down s
+Left a
+Right d
+Ability q
+EndTurn e
+View v
+Save p
+Load l
+Menu m
